@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | MainCrafts</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">MainCrafts</div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="features">
+  <h2>Contact Us</h2>
+
+  <form onsubmit="return saveFormData()" style="max-width:400px;margin:40px auto;">
+    <input type="text" id="name" placeholder="Your Name" style="width:100%;padding:10px;margin:10px 0;">
+    <input type="email" id="email" placeholder="Your Email" style="width:100%;padding:10px;margin:10px 0;">
+    <textarea id="message" placeholder="Your Message" style="width:100%;padding:10px;margin:10px 0;"></textarea>
+    <button class="btn" type="submit">Submit</button>
+  </form>
+  <p style="text-align:center;">
+  <a href="submissions.html">View Submissions</a>
+</p>
+</section>
+
+<footer>
+  <p>© 2025 MainCrafts. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
